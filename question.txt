@@ -1,0 +1,10 @@
+1. Change Text on Button Click
+
+Create a button that changes the text of a paragraph when clicked.
+
+ Concepts: onclick, getElementById, DOM manipulation
+
+ notes : 
+ -------
+ you have paragraph and edit btn 
+ when we click on the btn that paragraph should be editable and when you are editing the paragraph at that time you can cancel or save the changes
